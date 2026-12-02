@@ -38,7 +38,7 @@
     "author": "FrankNFT-labs",
     "license": "MIT",
     "devDependencies": {
-        "@chainlink/contracts": "^1.5.0",
+        "@chainlink/contracts": "^2.0.0",
         "@nomicfoundation/hardhat-toolbox-mocha-ethers": "^4.0.0",
         "chai": "^6.2.2",
         "dotenv": "^18.0.8",
