@@ -9,12 +9,12 @@
         "test": "hardhat test"
     },
     "dependencies": {
-        "@rocketh/deploy": "^0.22.5",
-        "@rocketh/diamond": "^0.20.5",
-        "@rocketh/node": "^0.22.4",
+        "@rocketh/deploy": "^0.22.6",
+        "@rocketh/diamond": "^0.20.6",
+        "@rocketh/node": "^0.23.0",
         "@rocketh/read-execute": "^0.23.1",
         "hardhat-deploy": "^2.3.0",
-        "rocketh": "^0.26.2",
+        "rocketh": "^0.27.0",
         "viem": "2.58.0"
     },
     "devDependencies": {
